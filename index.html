@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TallyTap — Tap. Speak. Done.</title>
+  <meta name="description" content="Voice-first expense logging for tradespeople. Tap. Speak. Done. Stay organized without paperwork." />
+  <link rel="icon" href="/favicon.ico" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="TallyTap — Tap. Speak. Done." />
+  <meta property="og:description" content="Voice-first expense logging for tradespeople. Stay organized just by speaking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tt: {
+              bg: '#F5F0E6',
+              ink: '#221A16',
+              accent: '#C85C2E',
+              accent2: '#0F2842'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'Noto Sans', 'Apple Color Emoji','Segoe UI Emoji'],
+            mono: ['Roboto Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New']
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-tt-bg text-tt-ink font-sans antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-tt-bg/80 border-b border-black/5">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="/assets/logo.png" alt="TallyTap logo" class="h-8 w-auto" />
+        <span class="sr-only">TallyTap</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#features" class="hover:text-tt-accent2">Features</a>
+        <a href="#how" class="hover:text-tt-accent2">How it works</a>
+        <a href="#pricing" class="hover:text-tt-accent2">Pricing</a>
+        <a href="#faq" class="hover:text-tt-accent2">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#waitlist" class="px-4 py-2 text-sm rounded-xl border border-black/10 hover:bg-black/5">Join waitlist</a>
+        <a href="#cta" class="px-4 py-2 text-sm rounded-xl bg-tt-accent text-white shadow-soft hover:opacity-95">Get the Beta</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-tt-accent2/70">
+          <span class="h-2 w-2 rounded-full bg-tt-accent"></span> Hands-Busy OS for Trades
+        </p>
+        <h1 class="mt-3 text-4xl sm:text-5xl font-extrabold leading-tight">
+          Made to keep your business organized — <span class="text-tt-accent">just by speaking.</span>
+        </h1>
+        <p class="mt-5 text-lg text-black/70 max-w-xl">
+          Log expenses in seconds with your voice. TallyTap captures what you said, categorizes it automatically, and keeps everything export-ready for your accountant.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a id="cta" href="#waitlist" class="px-6 py-3 rounded-xl bg-tt-accent text-white font-semibold shadow-soft hover:opacity-95">Get the Beta</a>
+          <a href="#demo" class="px-6 py-3 rounded-xl border border-black/10 hover:bg-black/5">Watch 60-sec demo</a>
+        </div>
+        <p class="mt-4 text-xs text-black/60">No typing. Offline safe. Export in one tap.</p>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-2xl bg-white shadow-soft border border-black/5 flex items-center justify-center">
+          <div class="text-center p-8">
+            <div class="mx-auto h-16 w-16 rounded-2xl bg-tt-accent/10 flex items-center justify-center mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-tt-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 0 0 3-3V7a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3zm5-3a5 5 0 1 1-10 0" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 13v2a4 4 0 0 0 8 0v-2m-8 6h8"/></svg>
+            </div>
+            <p class="font-semibold">Tap • Speak • Done</p>
+            <p class="text-sm text-black/70 mt-1">See your voice become a clean expense log instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
